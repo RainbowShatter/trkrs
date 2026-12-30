@@ -1,11 +1,6 @@
 # trkrs
-Simple terminal tracker for Termux
 
-## ⚠️ Mark, we ran into a problem...
-
-I can't believe I have to say this, but, the project has been coded with AI-assistance, also known as "vibecoding". It is recommended that this program should _NOT_ be trusted for daily use, but rather as a quirk program, since iImade this initially as a personal project.
-
-If you want to contribute to the human rewriting of the codebase, feel free to make pull requests and I'll review them as necessary.
+A very small 4-channel sample tracker for the terminal, with LSDJ-style controls.
 
 ## Install
 
