@@ -2,6 +2,10 @@
 
 A very small 4-channel sample tracker for the terminal, with LSDJ-style controls.
 
+## ⚠️ Mark, we ran into a problem.
+
+This app has been programmed with AI-assisted code, also known as "vibe-coding". Please, do not daily use this app, since it can be very unstable. It is also currently in a process of human rewriting, so, feel free to contribute with pull requests.
+
 ## Install
 
     sh install.sh
