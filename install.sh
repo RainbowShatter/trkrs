@@ -12,7 +12,7 @@ fi
 cargo install --path . --locked --force --root "$root"
 
 case ":$PATH:" in
-    *":$root/bin:"*) echo "Done. Type: trkrs" ;;
+    *":$root/bin:"*) echo "Done. Now you can use the trkrs command" ;;
     *) echo "Installed to $root/bin, which is not on your PATH. Add this to your shell profile:"
        echo "  export PATH=\"$root/bin:\$PATH\"" ;;
 esac
